@@ -1,0 +1,5 @@
+As such, python is indeed a versatile programming language.
+Generally, people use it for developing websites, analyzing data, and much more.
+Learning python opens up lots of opportunities in the technology sector.
+The following text is a sample text file for processing
+It will count the words within the document and convert the text to uppercase
